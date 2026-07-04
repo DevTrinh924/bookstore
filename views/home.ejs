@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <title>Cửa Hàng Sách</title>
+  <link rel="stylesheet" href="/users/css/home.css">
+  <link rel="stylesheet" href="/users/css/home.css">
+
+</head>
+<body>
+<div class="container">
+    <%- include('layouts/header'); -%>
+
+    <div class="slider">
+      <button class="arrow arrow-left" onclick="prevSlide()">&#10094;</button>
+      <button class="arrow arrow-right" onclick="nextSlide()">&#10095;</button>
+      <img src="/users/img/slider-1-1349x460.jpg" class="slide active">
+      <img src="/users/img/slider-2-1349x460.jpg" class="slide">
+    </div>
+ 
+    <section class="sp1">
+      <div class="ten1">
+        <span>SÁCH MỚI </span>
+      </div>
+      <div class="ten1-line"></div>
+        <a href="#" class="ten1-them">Xem thêm</a>
+           </th>
+          </tr>
+      
+     
+          <div class="book-list1">
+            <% data.forEach(book => { %>
+            <div class="book-item1">
+                <div class="book-img">
+                  <a href="/bookdetail/<%= book.id_sbm%>">
+                    <img src="<%= book.Imger %>" alt="<%= book.tensach %>">
+                 </a>
+                </div>
+                <div class="book-ten">
+                  <p><%= book.title %></p>
+                </div>
+                <div class="book-mota">
+                  <span class="mota-lon"><%= book.smalldescription %></span>
+                </div>
+            </div>
+            <% }); %>
+          </div>
+
+  </section>
+
+  
+
+  <div class="box-bar1">
+   <div class="box-bar2">
+    <img src="/users/img/banner-1-600x246.jpg" alt="Logo">
+   </div>
+   <div class="box-bar3">
+    <img src="/users/img/banner-2-600x246.jpg" alt="Logo">
+   </div>
+  </div>
+  <section class="sp1">
+    <div class=" info-1">
+      <div class="info-2">
+          <img src="/users/img/policy1-hover-0x0.png" alt="Giao hàng">
+          <p>GIAO HÀNG 24H</p>
+      </div>
+      <div class="info-2">
+          <img src="/users//img/policy2-hover-0x0.png" alt="Chất lượng">
+          <p>CHẤT LƯỢNG</p>
+      </div>
+      <div class="info-2">
+          <img src="/users//img/policy3-hover-0x0.png" alt="Nguồn gốc">
+          <p>NGUỒN GỐC</p>
+      </div>
+      <div class="info-2">
+          <img src="/users//img/policy4-hover-0x0.png" alt="Đổi trả">
+          <p>ĐỔI TRẢ</p>
+      </div>
+  </div>
+  </section>
+
+
+
+<%- include('layouts/footer'); -%>
+
+</div>
+</body>
+<script>
+  let currentSlide = 0;
+  const slides = document.querySelectorAll('.slide');
+  
+  function showSlide(index) {
+      slides.forEach((slide, i) => {
+          slide.style.opacity = i === index ? '1' : '0';
+      });
+  }
+  
+  function nextSlide() {
+      currentSlide = (currentSlide + 1) % slides.length;
+      showSlide(currentSlide);
+  }
+  
+  function prevSlide() {
+      currentSlide = (currentSlide - 1 + slides.length) % slides.length;
+      showSlide(currentSlide);
+  }
+  
+  setInterval(nextSlide, 3000); // Tự động chuyển ảnh sau 3 giây
+</script>
+<script>
+  document.getElementById('searchIcon').addEventListener('click', function() {
+      let query = document.getElementById('searchInput').value;
+      if (query) {
+          alert('Bạn đang tìm kiếm: ' + query);
+      } else {
+          alert('Vui lòng nhập từ khóa tìm kiếm!');
+      }
+  });
+</script>
+</body>
+</html>

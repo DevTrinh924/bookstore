@@ -1,0 +1,154 @@
+.breadcrumb {
+    background:#e4e3e3;
+    width: 100%;
+   
+    /* padding: 10px;
+    background-color: #eee;
+    margin: 10px; */
+}
+.box-rum{
+ margin: 0 auto;
+ width: 1200px;
+ padding: 0px 15px 0px 10px;
+}
+.box-rum .rum {
+    margin: 0;
+    font-size: 14px;
+    padding: 15px 0;
+    border-radius: 0;
+}
+.box-rum ul {
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+}
+.breadcrumb a{
+    padding: 0px 15px;
+    text-decoration: none;
+    color: #080606;
+}
+.breadcrumb a:hover{
+    color: #333;
+}
+.box-fa{
+    font-size: 14px;
+    padding: 0px 15px;
+    text-decoration: none;
+    color: #e00000;
+}
+/*  */
+.kt{
+    margin-bottom: 12px;
+    background: white;
+    padding: 0px 15px 0px 10px;
+}
+.register1{
+
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+  width: 1200px;
+}
+
+.ky{
+    width: 450px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+   
+    text-align: center;
+}
+.ky h2 {
+    margin-bottom: 10px;
+}
+.ky p {
+    font-size: 14px;
+    color: #666;
+}
+.ky p a {
+    color: #ff5722;
+    text-decoration: none;
+    font-weight: bold;
+}
+.ky .form-group {
+    margin: 10px 0;
+    text-align: left;
+}
+.form-group label {
+    font-size: 14px;
+    font-weight: bold;
+}
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+    margin-top: 5px;
+}
+ .btn-register {
+    width: 100%;
+    background: #ff7f50;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+.form-group  .btn-register:hover {
+    background: #ff5722;
+}
+.or {
+    margin: 15px 0;
+    font-size: 14px;
+    color: #666;
+}
+.social-buttons {
+    display: flex;
+    justify-content: center;
+}
+.social-btn {
+    padding: 10px;
+    width: 45%;
+    border: none;
+    color: white;
+    font-size: 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.facebook {
+    background: #3b5998;
+}
+.google {
+    background: #dd4b39;
+}
+.social-btn img {
+    width: 18px;
+    margin-right: 8px;
+}
+ /* .register .form-group {
+    margin-bottom: 20px;
+}
+
+.register .form-group label {
+    display: block;
+    font-weight: bold;
+}
+
+.register .form-group input[type="text"],
+.register .form-group input[type="email"],
+.register .form-group input[type="password"],
+.register .form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-bottom: 10px;
+} */

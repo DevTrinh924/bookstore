@@ -1,0 +1,70 @@
+
+.breadcrumb {
+    background:#e4e3e3;
+    width: 100%;
+    margin-bottom: 10px;
+    /* padding: 10px;
+    background-color: #eee;
+    margin: 10px; */
+}
+.box-rum{
+ margin: 0 auto;
+ width: 1200px;
+ padding: 0px 15px 0px 10px;
+}
+.box-rum .rum {
+    margin: 0;
+    font-size: 14px;
+    padding: 15px 0;
+    border-radius: 0;
+}
+.box-rum ul {
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+}
+.breadcrumb a{
+    padding: 0px 15px;
+    text-decoration: none;
+    color: #080606;
+}
+.breadcrumb a:hover{
+    color: #333;
+}
+.box-fa{
+    font-size: 14px;
+    padding: 0px 15px;
+    text-decoration: none;
+    color: #e00000;
+}
+.page {
+    width: 100%;
+}
+.gioithieu-1{
+    font-size: 14px;
+    margin: 0 auto;
+    width:1200px;
+
+    padding: 0px 15px 0px 10px;
+   
+}
+.gioithieu-text{
+    font-size: 14px;
+    color: #333;
+    padding: 1px 0px;
+
+
+}
+.title-head {
+    font-size: 14px;
+    text-transform: uppercase;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 9px 0px 10px 0px;
+    color: #2E3553;
+    text-decoration: none;
+}
+.gioithieu-mota{
+    font-size: 14px;
+    color: #333;
+    padding: 1px 0px;
+}

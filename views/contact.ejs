@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Cửa Hàng Sách</title>
+    <link rel="stylesheet" href="/users/css/contact.css">
+    <link rel="stylesheet" href="/users/css/home.css">
+
+  </head>
+</head>
+<body>
+    <div class="container">
+        <%- include('layouts/header'); -%>
+
+        <div class="breadcrumb">
+            <div class="box-rum">
+                <ul class="rum">
+                    <li><i class="fa fa-home"></i></li>
+                    <li><a href="/home">Trang chủ</a></li>
+                    <li><i class="fas fa-angle-right"></i></li>
+                    <li><span class="box-fa">liên hệ</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="contact">
+            <!-- Phần hiển thị bản đồ -->
+            <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d408.84973374912704!2d108.4597792420953!3d15.724469338945545!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1svi!2s!4v1739099510742!5m2!1svi!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"  ></iframe>
+            </div>
+            <!-- Phần liên hệ -->
+            <div class="contact-info">
+                <div class="box-lh1">
+                <h3>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Địa chỉ liên hệ
+                </h3>
+                <img src="img/vbook.png" alt="I.GO TRAVEL BAGS" width="250" height="70">
+                <p>
+                    <i class="fa-solid fa-home"></i> 
+                </i> Số A12, Đinh Tiên Hoàng, Q.Hoàn Kiếm, Hà Nội</p>
+                <p><i class="fa-solid fa-phone"></i> 0123 456 789</p>
+                </div>
+
+                <div class="box-lh2">
+                  <h3>
+                    <i class="fa-solid fa-envelope"></i>
+                    Form liên hệ
+                  </h3>
+                  <form>
+                      <input type="text" placeholder="Tên của bạn" required>
+                      <input type="email" placeholder="Địa chỉ Email" required>
+                      <textarea placeholder="Nội dung" required></textarea>
+                      <button type="submit">GỬI ĐI</button>
+                  </form>
+                </div>
+
+            </div>
+        </div>
+
+        <%- include('layouts/footer'); -%>
+
+    </div>
+</body>
+</html>

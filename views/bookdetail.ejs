@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<title>Cửa Hàng Sách</title>
+<link rel="stylesheet" href="/users/css/bookdetail.css">
+<link rel="stylesheet" href="/users/css/home.css">
+</head>
+</head>
+<body>
+<div class="container">
+    <%- include('layouts/header'); -%>
+    <div class="breadcrumb">
+        <div class="box-rum">
+            <ul class="rum">
+                <li><i class="fa fa-home"></i></li>
+                <li><a href="/home">Trang chủ</a></li>
+                <li><i class="fas fa-angle-right"></i></li>
+                <li><span class="box-fa">liên hệ</span></li>
+            </ul>
+        </div>
+    </div> 
+    <div class="sanphamct">
+        <div class="sanphamct-left">
+            <div class="sanphamct-top">
+                <div class="product-image">
+                    <img src="<%= book.Imger %>" alt="<%= book.title %>">
+                </div>
+
+                <div class="product-info">
+                    <h1><%= book.title %></h1>
+                   <div class="tacgia">
+                    Tác giả:
+                    <span> <%= book.author %></span>
+                   </div>
+                    <div class="theloai">
+                        ngày:
+                        <span><%= book.year %></span>
+                    </div>
+                    <div class="sao">
+                        Số bản:
+                        <span>1</span>
+                        <span>Sách</span> 
+                        <span>Mới</span>
+                        <span>Mới nhất</span>
+                        <span>Đã xem: 120</span>
+                        <span>Đã đánh giá: 120</span>
+                    </div>
+                    <div class=" mota">
+                        <p style="text-align: justify;"><%= book.smalldescription %></p>
+                    </div>
+                </div>
+                
+            </div>
+            <div class="sanphamct-bottom">
+                <div class="review-mota">
+                    <div class="motak">
+                        <div class="mota1">
+                            <span class="title">Mô tả</span>
+                        </div>
+                    </div>
+
+                    <div class="mota2">
+                        <p style="text-align: justify;"><%= book.description %></p>
+            
+                        <p style="text-align: center;"><img src="<%= book.Imger %>"></p>
+                       
+                    </div>
+
+                </div>
+
+            </div>
+    </div>
+
+        <div class="sanphamct-right">
+            <div class="sanphamct-top1">
+                <div class="item-top">
+                    <div class="item">
+                        <div class="icon-item">
+                            <img src="https://vbooks.exdomain.net/image/cache/catalog/services/srv-1-64x64.png" alt="Giao hàng trong 24h">
+                        </div>
+                    </div>
+                    <span class="title">
+                        Giao hàng trong 24h    	    
+                    </span>
+                    <p class="caption">
+                        Áp dụng với đơn hàng trên 500.000 đ ở Hồ Chí Minh và Hà Nội.
+                    </p>    	   
+                </div>
+                <div class="item-top">
+                    <div class="item">
+                        <div class="icon-item">
+                            <img src="https://vbooks.exdomain.net/image/cache/catalog/services/srv-1-64x64.png" alt="Giao hàng trong 24h">
+                        </div>
+                    </div>
+                    <span class="title">
+                        Giao hàng trong 24h    	    
+                    </span>
+                    <p class="caption">
+                        Áp dụng với đơn hàng trên 500.000 đ ở Hồ Chí Minh và Hà Nội.
+                    </p>    	   
+                </div>
+                <div class="item-top">
+                    <div class="item">
+                        <div class="icon-item">
+                            <img src="https://vbooks.exdomain.net/image/cache/catalog/services/srv-1-64x64.png" alt="Giao hàng trong 24h">
+                        </div>
+                     </div>
+                    <span class="title">
+                        Giao hàng trong 24h    	    
+                    </span>
+                    <p class="caption">
+                        Áp dụng với đơn hàng trên 500.000 đ ở Hồ Chí Minh và Hà Nội.
+                    </p>    	   
+                </div>
+            </div>
+
+            <!-- <div class="book-list">
+                <h2>Sách mới ra mắt</h2>
+                <div class="book-item">
+
+                    <div class="book-g">
+                        <div class="book-info">
+                            <div class="book-img2">
+                                <img src="/users/img/bikipnauanlanvaobep1-468x500.jpg" alt="Book 1">
+                            </div>
+                            <div class="boot-texk">
+                                <h3>Lấn Vào Bếp</h3>
+                                <div class="price">
+                                    <span class="old-price">97,000đ</span>
+                                    <span class="new-price">129,000đ</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div> -->
+                
+        </div>
+    </div>
+    <div class="content">
+        <div class="lik"></div>
+        <h1><i class="fas fa-star"></i> Đánh Giá Sản Phẩm</h1>
+        <!-- Form nhập đánh giá -->
+        <div class="review-form">
+            <form id="reviewForm">
+                <div class="form-group">
+                    <label for="rating">Xếp hạng:</label>
+                    <div class="star-rating">
+                        <input type="radio" id="star5" name="rating" value="5" required><label for="star5"><i class="fas fa-star"></i></label>
+                        <input type="radio" id="star4" name="rating" value="4"><label for="star4"><i class="fas fa-star"></i></label>
+                        <input type="radio" id="star3" name="rating" value="3"><label for="star3"><i class="fas fa-star"></i></label>
+                        <input type="radio" id="star2" name="rating" value="2"><label for="star2"><i class="fas fa-star"></i></label>
+                        <input type="radio" id="star1" name="rating" value="1"><label for="star1"><i class="fas fa-star"></i></label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="comment">Nội dung đánh giá:</label>
+                    <textarea id="comment" placeholder="Viết đánh giá của bạn..." required></textarea>
+                </div>
+
+                <button type="submit">Gửi Đánh Giá</button>
+            </form>
+        </div>
+
+        <!-- Phần hiển thị đánh giá -->
+        <div class="reviews" id="reviewList">
+            <h2>Các Đánh Giá (<span id="reviewCount">0</span>)</h2>
+            <!-- Đánh giá sẽ được thêm động bằng JS -->
+        </div>
+   
+    </div>
+    <div class="sp-lien-quan">
+        <div class="book-section">
+            <div class="book-text">
+                <h2>SÁCH CÙNG CHUYÊN MỤC</h2>
+            </div>
+            <div class="book-list1">
+                <div class="book-item1">
+                    <div class="book-img">
+                        <img src="https://cdn0.fahasa.com/media/catalog/product/1/4/1451b.jpg" alt="Huyết Chỉ Đoạt Hồn Truyền Full">
+                    </div>
+                    <div class="book-ten">
+                        <p>Huyết Chỉ Đoạt Hồn Truyền Full</p>
+                    </div>
+                    <div class="book-mota">
+                    <span class="mota-lon">Cuốn sách do tác giả trẻ Minh Đức - chủ nhân blog Bếp nhà Sói - chuyên về bánh ngọt thực hiện. Theo chia sẻ của chính tác giả: “Chúng ta chỉ có một cuộc đời, một cơ hội để làm tất cả những gì mình thích. Hãy suy nghĩ thật kĩ trước khi làm một điều gì đó, và hãy làm những gì mà bản thân mình thấy vui, đừng bao giờ hối hận về bất cứ điều gì.”
+                             Đó có lẽ cũng là lí do mà chàng trai ấy</span>
+                    </div>
+                </div>
+                <div class="book-item1">
+                    <div class="book-img">
+                        <img src="https://cdn0.fahasa.com/media/catalog/product/1/4/1451b.jpg" alt="Huyết Chỉ Đoạt Hồn Truyền Full">
+                    </div>
+                    <div class="book-ten">
+                        <p>Huyết Chỉ Đoạt Hồn Truyền Full</p>
+                    </div>
+                    <div class="book-mota">
+                    <span class="mota-lon">Cuốn sách do tác giả trẻ Minh Đức - chủ nhân blog Bếp nhà Sói - chuyên về bánh ngọt thực hiện. Theo chia sẻ của chính tác giả: “Chúng ta chỉ có một cuộc đời, một cơ hội để làm tất cả những gì mình thích. Hãy suy nghĩ thật kĩ trước khi làm một điều gì đó, và hãy làm những gì mà bản thân mình thấy vui, đừng bao giờ hối hận về bất cứ điều gì.”
+                             Đó có lẽ cũng là lí do mà chàng trai ấy</span>
+                    </div>
+                </div>
+                <div class="book-item1">
+                    <div class="book-img">
+                        <img src="https://cdn0.fahasa.com/media/catalog/product/1/4/1451b.jpg" alt="Huyết Chỉ Đoạt Hồn Truyền Full">
+                    </div>
+                    <div class="book-ten">
+                        <p>Huyết Chỉ Đoạt Hồn Truyền Full</p>
+                    </div>
+                    <div class="book-mota">
+                    <span class="mota-lon">Cuốn sách do tác giả trẻ Minh Đức - chủ nhân blog Bếp nhà Sói - chuyên về bánh ngọt thực hiện. Theo chia sẻ của chính tác giả: “Chúng ta chỉ có một cuộc đời, một cơ hội để làm tất cả những gì mình thích. Hãy suy nghĩ thật kĩ trước khi làm một điều gì đó, và hãy làm những gì mà bản thân mình thấy vui, đừng bao giờ hối hận về bất cứ điều gì.”
+                             Đó có lẽ cũng là lí do mà chàng trai ấy</span>
+                    </div>
+                </div>
+                <div class="book-item1">
+                    <div class="book-img">
+                        <img src="https://cdn0.fahasa.com/media/catalog/product/1/4/1451b.jpg" alt="Huyết Chỉ Đoạt Hồn Truyền Full">
+                    </div>
+                    <div class="book-ten">
+                        <p>Huyết Chỉ Đoạt Hồn Truyền Full</p>
+                    </div>
+                    <div class="book-mota">
+                    <span class="mota-lon">Cuốn sách do tác giả trẻ Minh Đức - chủ nhân blog Bếp nhà Sói - chuyên về bánh ngọt thực hiện. Theo chia sẻ của chính tác giả: “Chúng ta chỉ có một cuộc đời, một cơ hội để làm tất cả những gì mình thích. Hãy suy nghĩ thật kĩ trước khi làm một điều gì đó, và hãy làm những gì mà bản thân mình thấy vui, đừng bao giờ hối hận về bất cứ điều gì.”
+                             Đó có lẽ cũng là lí do mà chàng trai ấy</span>
+                    </div>
+                </div>
+                
+            </div>
+     </div>
+    </div>
+
+
+    <%- include('layouts/footer'); -%>
+</div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

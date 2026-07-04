@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Cửa Hàng Sách</title>
+    <link rel="stylesheet" href="/users/css/book.css">
+    <link rel="stylesheet" href="/users/css/home.css">
+  </head>
+</head>
+<body>
+    <div class="container">
+        <%- include('layouts/header'); -%>
+        <div class="breadcrumb">
+            <div class="box-rum">
+                <ul class="rum">
+                    <li><i class="fa fa-home"></i></li>
+                    <li><a href="/home">Trang chủ</a></li>
+                    <li><i class="fas fa-angle-right"></i></li>
+                    <li><span class="box-fa">Tất các san phẩm</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="product">
+            <div class="product-left">
+             
+                    <!-- <input type="text" placeholder="Tìm kiếm sản phẩm...">
+                    <i  class="fas fa-search"></i> -->
+                    <form class="search" action="/search" method="get">
+                        <input type="text" name="keyword" placeholder="Tìm kiếm sản phẩm..." required>
+                        <button type="submit"><i class="fas fa-search"></i></button>
+                    
+                    </form>  
+                <div class="filter">
+                    
+                    <h2 class="title">
+                        <i class="fas fa-filter"></i>
+                        Lọc sản phẩm
+                    </h2>
+                    <div class="filter-price">
+                        <h3>Giá</h3>
+                     <form class="filter-form">
+                        <label><input type="radio" name="price" value="all" checked> Tất cả</label><br>
+                        <label><input type="radio" name="price" value="low"> Dưới 50,000 VND</label><br>
+                        <label><input type="radio" name="price" value="medium"> 100,000 - 300,000 VND</label><br>
+                        <label><input type="radio" name="price" value="high"> Trên 300,000 VND</label>
+                     </form>
+
+                     <h3 class="text">Tác giả</h3>
+                     <form class="filter-form1">
+                        <label><input type="radio" name="price" value="all" checked> The Windy</label><br>
+                        <label><input type="radio" name="price" value="low"> kim Khánh</label><br>
+                        <label><input type="radio" name="price" value="medium"> Nguyễn Nhật Ánh</label><br>
+                        <label><input type="radio" name="price" value="high"> Hoa Mai</label>
+                     </form>
+                    </div>
+                </div>
+            </div>
+            <div class="product-right">
+                <div class="book-list2">
+                    <% if (Array.isArray(data) && data.length > 0) { %>
+                        <% data.forEach(book => { %>
+                            <div class="book-item1">
+                                <div class="book-img">
+                                    <a href="/bookdetail/<%= book.id_sbm %>">
+                                        <img src="<%= book.Imger %>" alt="<%= book.tensach %>">
+                                    </a>
+                                </div>
+                                <div class="book-ten">
+                                    <p><%= book.title %></p>
+                                </div>
+                                <div class="book-mota">
+                                    <span class="mota-lon"><%= book.smalldescription %></span>
+                                </div>
+                            </div>
+                        <% }); %>
+                    <% } else { %>
+                        <p>Không tìm thấy sản phẩm nào.</p>
+                    <% } %>
+                    
+                </div>
+            </div>
+        </div>
+        
+
+
+        <%- include('layouts/footer'); -%>
+
+    </div>
+</body>
+</html>
